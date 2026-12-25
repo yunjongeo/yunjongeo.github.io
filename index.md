@@ -87,10 +87,6 @@ VoxEU, Center for Economic Policy Research, April 2022
 
 ## Working Papers
 
-### Generalized Bayesian Inference for Nonregular Models
-with [Jaewon William Lee](https://jwlee2000.github.io/)
-[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7274738)
-
 ### Bayesian Inference for Multivariate Regressions with Structural Breaks under Misspecification
 with [Jaewon William Lee](https://jwlee2000.github.io/)
 Revise and resubmit, *Journal of Econometrics*
@@ -100,6 +96,10 @@ Revise and resubmit, *Journal of Econometrics*
 with [Hie Joo Ahn](https://sites.google.com/site/hiejooahn/)
 Previously circulated as “Recession Shapes of Regional Evolution: Factors of Hysteresis,” FEDS Working Paper No. 2025-62
 [Paper](https://www.federalreserve.gov/econres/feds/files/2025062r1pap.pdf) · [Media coverage (Central Banking)](https://www.centralbanking.com/central-banks/financial-stability/7974789/new-england-is-pocket-of-recession-risk-in-us-fed-study?check_logged_in=1&ref=search)
+
+### Generalized Bayesian Inference for Nonregular Models
+with [Jaewon William Lee](https://jwlee2000.github.io/)
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7274738)
 
 ### Optimal Interest-Rate Rules: What Should a Central Bank Target?
 with [Denny Lie](https://sites.google.com/site/dennylie/)
