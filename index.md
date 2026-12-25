@@ -84,3 +84,24 @@ with [Hie Joo Ahn](https://sites.google.com/site/hiejooahn/) and Lucas Moyon
 with [Luis Uzeda](https://sites.google.com/site/luisuzedagarcia) and [Benjamin Wong](https://sites.google.com/site/benjaminwongshijie/)
 VoxEU, Center for Economic Policy Research, April 2022
 [Column](https://cepr.org/voxeu/columns/goods-inflation-likely-transitory-upside-risks-longer-term-inflation-remain)
+
+## Working Papers
+
+### Generalized Bayesian Inference for Nonregular Models
+with [Jaewon William Lee](https://jwlee2000.github.io/)
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7274738)
+
+### Bayesian Inference for Multivariate Regressions with Structural Breaks under Misspecification
+with [Jaewon William Lee](https://jwlee2000.github.io/)
+Revise and resubmit, *Journal of Econometrics*
+[Paper](https://www.dropbox.com/scl/fi/700qgsqi2ke0myzd7k2e0/Eo_Lee_Asymptotic_rev.pdf?rlkey=bm6rohq63fi75rz5jow3raegb&raw=1) · [Online appendix](https://www.dropbox.com/scl/fi/nk4xs6v53y75mjls6cmgt/Eo_Lee_Asymptotic_supplemental.pdf?rlkey=x2qgkd35h4456oluwzu5cjhcc&raw=1)
+
+### Hysteresis and the Role of Downward Nominal Wage Rigidity: Evidence from U.S. States
+with [Hie Joo Ahn](https://sites.google.com/site/hiejooahn/)
+Previously circulated as “Recession Shapes of Regional Evolution: Factors of Hysteresis,” FEDS Working Paper No. 2025-62
+[Paper](https://www.federalreserve.gov/econres/feds/files/2025062r1pap.pdf) · [Media coverage (Central Banking)](https://www.centralbanking.com/central-banks/financial-stability/7974789/new-england-is-pocket-of-recession-risk-in-us-fed-study?check_logged_in=1&ref=search)
+
+### Optimal Interest-Rate Rules: What Should a Central Bank Target?
+with [Denny Lie](https://sites.google.com/site/dennylie/)
+
+### Estimating the Output Gap Using Survey Expectations
