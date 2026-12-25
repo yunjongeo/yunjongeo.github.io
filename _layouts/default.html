@@ -20,11 +20,12 @@ body {
   word-break: keep-all; overflow-wrap: anywhere;
 }
 .wrap { max-width: 780px; margin: 0 auto; padding: 0 22px; }
-a { color: var(--accent); text-underline-offset: 3px; }
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+a:hover { text-decoration-color: currentColor; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 nav, footer { font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
 nav { padding: 20px 0; font-size: 15px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
-nav a { text-decoration: none; }
+nav a { text-decoration: none; font-weight: 600; }
 nav a:hover { text-decoration: underline; }
 main { padding-top: 40px; }
 h1 { font-size: 38px; line-height: 1.2; margin: 0 0 10px; }
