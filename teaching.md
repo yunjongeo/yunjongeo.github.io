@@ -2,6 +2,7 @@
 layout: default
 title: Yunjong Eo
 tab: Teaching
+photo: summer_sun.jpg
 ---
 Professor of Economics, Korea University
 
