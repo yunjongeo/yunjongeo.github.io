@@ -51,14 +51,6 @@ footer { margin-top: 56px; padding: 20px 0 40px; border-top: 1px solid var(--lin
   <a href="fred.html">FRED at a glance</a>
   <a href="korea.html" lang="ko">한국경제</a>
 </nav>
-<script>
-/* 메뉴 높이를 재서, 메뉴를 눌렀을 때 제목이 가려지지 않게 합니다 */
-(function () {
-  var nav = document.querySelector('nav');
-  function fit() { document.documentElement.style.setProperty('--nav', nav.offsetHeight + 'px'); }
-  fit(); addEventListener('resize', fit); addEventListener('load', fit);
-})();
-</script>
 <main>
 {% if page.photo %}<img class="photo" src="{{ page.photo }}" alt="{{ page.title }}" onerror="this.remove()">{% endif %}
 <h1>{{ page.title }}</h1>
@@ -66,5 +58,26 @@ footer { margin-top: 56px; padding: 20px 0 40px; border-top: 1px solid var(--lin
 </main>
 <footer>© 2026 Yunjong Eo</footer>
 </div>
+<script>
+/* 메뉴 높이를 재서 제목이 가려지지 않게 하고,
+   마지막 항목(Working Papers)도 메뉴 바로 아래까지 올라오도록 페이지 끝에 여백을 둡니다 */
+(function () {
+  var root = document.documentElement, nav = document.querySelector('nav');
+  var first = document.getElementById('publications');
+  function fit() {
+    root.style.setProperty('--nav', nav.offsetHeight + 'px');
+    if (!first) return;
+    var all = document.querySelectorAll('h2'), last = all[all.length - 1];
+    var below = document.querySelector('.wrap').getBoundingClientRect().bottom - last.getBoundingClientRect().top;
+    document.body.style.paddingBottom = Math.max(0, Math.ceil(root.clientHeight - nav.offsetHeight - 18 - below)) + 'px';
+  }
+  function jump() {
+    fit();
+    var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (t) t.scrollIntoView();
+  }
+  fit(); addEventListener('resize', fit); addEventListener('load', jump);
+})();
+</script>
 </body>
 </html>
