@@ -24,12 +24,13 @@ a { color: var(--accent); text-underline-offset: 3px; text-decoration-color: col
 a:hover { text-decoration-color: currentColor; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 nav, footer { font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
-nav { padding: 20px 0; font-size: 15px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+/* 스크롤해도 메뉴가 위에 계속 보입니다 */
+nav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); margin: 0 -22px; padding: 14px 22px; font-size: 15px; display: flex; gap: 18px; white-space: nowrap; overflow-x: auto; }
 nav a { text-decoration: none; font-weight: 600; }
 nav a:hover { text-decoration: underline; }
 main { padding-top: 40px; }
 h1 { font-size: 34px; line-height: 1.2; margin: 0 0 10px; }
-h2 { font-size: 20px; margin: 40px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line); clear: both; }
+h2 { font-size: 20px; margin: 40px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line); clear: both; scroll-margin-top: 72px; }
 h3 { font-size: 16px; line-height: 1.4; margin: 20px 0 2px; }
 p { margin: 0 0 14px; white-space: pre-line; } /* 마크다운의 줄바꿈을 그대로 보여 줍니다 */
 em { color: var(--muted); }
