@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.tab %}{{ page.tab }} | {% endif %}{{ page.title }}</title>
+<title>{{ page.title }} | {{ page.tab | default: 'Korea U.' }}</title>
 {% if page.description %}<meta name="description" content="{{ page.description }}">{% endif %}
 <style>
 /* --accent 가 링크와 메뉴 색입니다 */
@@ -16,7 +16,7 @@ html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
   margin: 0; background: var(--bg); color: var(--text);
-  font: 17px/1.65 Georgia, "Noto Serif KR", "Nanum Myeongjo", "AppleMyungjo", "Batang", serif;
+  font: 16px/1.6 Georgia, "Noto Serif KR", "Nanum Myeongjo", "AppleMyungjo", "Batang", serif;
   word-break: keep-all; overflow-wrap: anywhere;
 }
 .wrap { max-width: 780px; margin: 0 auto; padding: 0 22px; }
@@ -28,9 +28,9 @@ nav { padding: 20px 0; font-size: 15px; display: flex; flex-wrap: wrap; gap: 6px
 nav a { text-decoration: none; font-weight: 600; }
 nav a:hover { text-decoration: underline; }
 main { padding-top: 40px; }
-h1 { font-size: 38px; line-height: 1.2; margin: 0 0 10px; }
-h2 { font-size: 23px; margin: 44px 0 20px; padding-bottom: 8px; border-bottom: 1px solid var(--line); clear: both; }
-h3 { font-size: 18px; line-height: 1.4; margin: 24px 0 3px; }
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 10px; }
+h2 { font-size: 20px; margin: 40px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line); clear: both; }
+h3 { font-size: 16px; line-height: 1.4; margin: 20px 0 2px; }
 p { margin: 0 0 14px; white-space: pre-line; } /* 마크다운의 줄바꿈을 그대로 보여 줍니다 */
 em { color: var(--muted); }
 .photo { float: right; width: 160px; height: 200px; object-fit: cover; border-radius: 4px; margin: 0 0 20px 32px; }
@@ -46,6 +46,7 @@ footer { margin-top: 56px; padding: 20px 0 40px; border-top: 1px solid var(--lin
   <a href="./#policy-briefs">Policy Briefs</a>
   <a href="./#working-papers">Working Papers</a>
   <a href="teaching.html">Teaching</a>
+  <a href="fred.html">FRED</a>
   <a href="korea.html" lang="ko">한국경제</a>
 </nav>
 <main>

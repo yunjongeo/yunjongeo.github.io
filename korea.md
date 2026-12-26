@@ -4,7 +4,13 @@ title: 어윤종
 tab: 한국경제
 lang: ko
 ---
-고려대학교 경제학과 교수
+경제학과 교수
+고려대학교, 서울 02841
+yunjong.eo[at]gmail.com
+
+[한글이력서](https://www.dropbox.com/scl/fi/nlejxcxskjen1eu9z4nut/_.pdf?rlkey=7ev0hvu5um8wop3paggfifbjm&raw=1) · [Curriculum Vitae](https://www.dropbox.com/scl/fi/k3p3pyunbi4jir1vxnqqw/cv_Eo.pdf?rlkey=aysh4njy5dr0s012okiyxb1v8&raw=1)
+
+*Life is a collection of every single decision we've made under constraints.*
 
 ## 한국경제
 

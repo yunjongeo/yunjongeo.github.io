@@ -2,6 +2,7 @@
 
 - `index.md` 첫 화면 (소개, 논문, 정책 브리프)
 - `teaching.md` 강의
+- `fred.md` FRED at a glance
 - `korea.md` 한국경제
 - `_layouts/default.html` 디자인과 메뉴
 - `photo.jpg` 사진
