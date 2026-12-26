@@ -25,12 +25,13 @@ a:hover { text-decoration-color: currentColor; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 nav, footer { font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
 /* 스크롤해도 메뉴가 위에 계속 보입니다 */
-nav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); margin: 0 -22px; padding: 14px 22px; font-size: 15px; display: flex; gap: 18px; white-space: nowrap; overflow-x: auto; }
+nav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); margin: 0 -22px; padding: 14px 22px; font-size: 15px; display: flex; flex-wrap: wrap; gap: 6px 18px; white-space: nowrap; }
+@media (max-width: 560px) { nav { font-size: 13px; padding-top: 10px; padding-bottom: 10px; gap: 6px 12px; } }
 nav a { text-decoration: none; font-weight: 600; }
 nav a:hover { text-decoration: underline; }
 main { padding-top: 40px; }
 h1 { font-size: 34px; line-height: 1.2; margin: 0 0 10px; }
-h2 { font-size: 20px; margin: 40px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line); clear: both; scroll-margin-top: 72px; }
+h2 { font-size: 20px; margin: 40px 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line); clear: both; scroll-margin-top: calc(var(--nav, 72px) + 18px); }
 h3 { font-size: 16px; line-height: 1.4; margin: 20px 0 2px; }
 p { margin: 0 0 14px; white-space: pre-line; } /* 마크다운의 줄바꿈을 그대로 보여 줍니다 */
 em { color: var(--muted); }
@@ -50,6 +51,14 @@ footer { margin-top: 56px; padding: 20px 0 40px; border-top: 1px solid var(--lin
   <a href="fred.html">FRED at a glance</a>
   <a href="korea.html" lang="ko">한국경제</a>
 </nav>
+<script>
+/* 메뉴 높이를 재서, 메뉴를 눌렀을 때 제목이 가려지지 않게 합니다 */
+(function () {
+  var nav = document.querySelector('nav');
+  function fit() { document.documentElement.style.setProperty('--nav', nav.offsetHeight + 'px'); }
+  fit(); addEventListener('resize', fit); addEventListener('load', fit);
+})();
+</script>
 <main>
 {% if page.photo %}<img class="photo" src="{{ page.photo }}" alt="{{ page.title }}" onerror="this.remove()">{% endif %}
 <h1>{{ page.title }}</h1>
