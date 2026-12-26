@@ -80,9 +80,9 @@ with [Hie Joo Ahn](https://sites.google.com/site/hiejooahn/) and Lucas Moyon
 *FEDS Notes*, Board of Governors of the Federal Reserve System, January 2026
 [Note](https://www.federalreserve.gov/econres/notes/feds-notes/assessing-recession-risks-with-state-level-data-20260107.html)
 
-### Goods inflation is likely transitory, but upside risks to longer-term inflation remain
+### Goods Inflation Is Likely Transitory, but Upside Risks to Longer-Term Inflation Remain
 with [Luis Uzeda](https://sites.google.com/site/luisuzedagarcia) and [Benjamin Wong](https://sites.google.com/site/benjaminwongshijie/)
-VoxEU, Center for Economic Policy Research, April 2022
+*VoxEU*, CEPR, April 2022
 [Column](https://cepr.org/voxeu/columns/goods-inflation-likely-transitory-upside-risks-longer-term-inflation-remain)
 
 ## Working Papers
