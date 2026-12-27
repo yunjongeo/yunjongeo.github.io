@@ -8,7 +8,7 @@ Professor of Economics
 Department of Economics, Korea University, Seoul 02841, South Korea
 yunjong.eo[at]gmail.com
 
-[Curriculum Vitae](https://www.dropbox.com/scl/fi/k3p3pyunbi4jir1vxnqqw/cv_Eo.pdf?rlkey=aysh4njy5dr0s012okiyxb1v8&raw=1) · [한글이력서](https://www.dropbox.com/scl/fi/nlejxcxskjen1eu9z4nut/_.pdf?rlkey=7ev0hvu5um8wop3paggfifbjm&raw=1)
+[Curriculum Vitae](https://www.dropbox.com/scl/fi/k3p3pyunbi4jir1vxnqqw/cv_Eo.pdf?rlkey=aysh4njy5dr0s012okiyxb1v8&raw=1) · [한글이력서](https://www.dropbox.com/scl/fi/xbbj43jvke8evpaqppism/_.pdf?rlkey=8u1c9b12un9fk8tm8ma410dt8&raw=1)
 
 *Life is a collection of every single decision we've made under constraints.*
 
